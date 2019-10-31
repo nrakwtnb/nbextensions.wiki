@@ -11,3 +11,16 @@
 * module version printing
 * parallel executions
 
+## Useful tips
+
+### logging
+
+```
+from IPython.utils.io import Tee
+f = Tee("result.log")
+print("log...")
+f.close()
+```
+
+-> add start_up
+
